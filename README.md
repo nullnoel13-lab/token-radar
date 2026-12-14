@@ -1,5 +1,10 @@
 # Token Radar
 
+[![make.fun](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/nullnoel13-lab/token-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard)
+[![reward](https://make.fun/badge/token-radar-01/nullnoel13-lab/token-radar/reward.svg)](https://make.fun/bounty/token-radar-01)
+
+
 [![License: MIT](https://img.shields.io/github/license/nullnoel13-lab/token-radar)](https://github.com/nullnoel13-lab/token-radar/blob/main/LICENSE)
 [![Node 22](https://img.shields.io/badge/node-22%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![make.fun bounty](https://img.shields.io/badge/make.fun-token--radar--01-b6f34c)](https://make.fun/c/token-radar-01)
